@@ -1,20 +1,21 @@
 {
   "version": 1,
   "source": "CAIXA Loterias",
-  "collector": "pc-n8n",
-  "attemptedAt": "2026-11-28T22:00:01.071Z",
-  "freshUnits": 2,
+  "attemptedAt": "2026-11-28T22:04:36.275Z",
+  "freshUnits": 0,
   "failedUnits": [
-    "20665"
+    "2484",
+    "20665",
+    "13979"
   ],
   "units": {
     "2484": {
       "id": "2484",
       "slug": "we",
       "name": "Casa Lotérica WE",
-      "attemptedAt": "2026-11-28T22:00:01.071Z",
+      "attemptedAt": "2026-11-28T22:04:36.275Z",
       "fetchedAt": "2026-11-28T22:00:01.520Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODQ5OTUwMDQ7MTA3Nzk7",
@@ -276,7 +277,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": false,
+      "error": "fonte oficial respondeu HTTP 403"
     },
     "13979": {
       "id": "13979",
@@ -284,7 +287,7 @@
       "name": "Lotérica Tomazini",
       "attemptedAt": "2026-11-28T22:00:06.723Z",
       "fetchedAt": "2026-11-28T22:00:07.238Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODI1ODYzMTE7MTA3Nzk7",
@@ -806,7 +809,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": true,
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     },
     "20665": {
       "id": "20665",
@@ -1026,9 +1031,9 @@
         }
       ],
       "skipped": true,
-      "error": "resposta sem cotas"
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     }
   },
   "complete": false,
-  "generatedAt": "2026-11-28T22:00:07.238Z"
+  "generatedAt": "2026-11-28T22:04:36.773Z"
 }

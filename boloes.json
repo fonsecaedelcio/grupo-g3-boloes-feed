@@ -1,18 +1,21 @@
 {
   "version": 1,
   "source": "CAIXA Loterias",
-  "collector": "pc-n8n",
-  "attemptedAt": "2026-11-29T00:50:01.286Z",
-  "freshUnits": 3,
-  "failedUnits": [],
+  "attemptedAt": "2026-11-29T00:51:04.849Z",
+  "freshUnits": 0,
+  "failedUnits": [
+    "2484",
+    "20665",
+    "13979"
+  ],
   "units": {
     "2484": {
       "id": "2484",
       "slug": "we",
       "name": "Casa Lotérica WE",
-      "attemptedAt": "2026-11-29T00:50:01.286Z",
+      "attemptedAt": "2026-11-29T00:51:04.849Z",
       "fetchedAt": "2026-11-29T00:50:01.703Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODI2OTEwMDc7MTA3Nzk7",
@@ -261,7 +264,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": false,
+      "error": "fonte oficial respondeu HTTP 403"
     },
     "13979": {
       "id": "13979",
@@ -269,7 +274,7 @@
       "name": "Lotérica Tomazini",
       "attemptedAt": "2026-11-29T00:50:02.029Z",
       "fetchedAt": "2026-11-29T00:50:02.835Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1MzY0MDkzNDE7MTA4MDQ7",
@@ -791,7 +796,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": true,
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     },
     "20665": {
       "id": "20665",
@@ -799,7 +806,7 @@
       "name": "Praça XI · Shiaku",
       "attemptedAt": "2026-11-29T00:50:01.703Z",
       "fetchedAt": "2026-11-29T00:50:02.029Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs3MjMyNDg5MTA7MTA3OTk7",
@@ -996,9 +1003,11 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": true,
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     }
   },
-  "complete": true,
-  "generatedAt": "2026-11-29T00:50:02.836Z"
+  "complete": false,
+  "generatedAt": "2026-11-29T00:51:05.405Z"
 }

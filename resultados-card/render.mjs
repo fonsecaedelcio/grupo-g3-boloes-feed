@@ -51,15 +51,28 @@ const cheio = (v) => "R$ " + Number(v).toLocaleString("pt-BR", { minimumFraction
 // Reserva: API oficial da CAIXA, convertida para o formato do site.
 // Usada só quando o site não tem o resultado da data alvo (em 27/11 o site
 // ficou parado em 26/11 e a Quina em 19/11, e o card do dia não saiu).
-async function buscarCaixa(jogo) {
+// O endereço "último concurso" da CAIXA às vezes fica preso no concurso anterior
+// por horas (29/11: Mega-Sena 3092 já saíra, mas /megasena ainda mostrava a 3091
+// e o card do domingo não saiu). Se o último não é da data alvo e o próximo
+// concurso é dessa data, busca o concurso seguinte pelo número.
+async function buscarCaixa(jogo, data) {
+  const c = await buscarCaixaUrl(jogo, CAIXA + jogo);
+  if (c && data && c.data !== data && c.proximaData === data && c.concurso) {
+    const n = await buscarCaixaUrl(jogo, CAIXA + jogo + "/" + (Number(c.concurso) + 1));
+    if (n && n.data === data) { console.log(`CAIXA ${jogo}: último preso no ${c.concurso}, usado o ${n.concurso}`); return n; }
+  }
+  return c;
+}
+
+async function buscarCaixaUrl(jogo, url) {
   for (let t = 1; t <= 2; t++) {
     try {
-      const r = await fetch(CAIXA + jogo, { headers: { accept: "application/json", "user-agent": "Mozilla/5.0" } });
+      const r = await fetch(url, { headers: { accept: "application/json", "user-agent": "Mozilla/5.0" } });
       if (r.ok) {
         const c = await r.json();
         const tc = (c.nomeTimeCoracaoMesSorte || "").replace(/\u0000/g, "").trim();
         return {
-          concurso: c.numero, data: c.dataApuracao,
+          concurso: c.numero, data: c.dataApuracao, proximaData: c.dataProximoConcurso,
           dezenas: [...(c.listaDezenas || []), ...(c.listaDezenasSegundoSorteio || [])],
           trevos: c.trevosSorteados || [],
           timeCoracao: jogo === "timemania" ? tc || null : null,
@@ -201,7 +214,7 @@ async function main() {
   for (const jogo of Object.keys(JOGOS)) {
     let j = await buscar(jogo);
     if (!FIXTURES && (!j || j.data !== data)) {
-      const c = await buscarCaixa(jogo);
+      const c = await buscarCaixa(jogo, data);
       if (c && c.data === data) { j = c; console.log(`${jogo}: site sem ${data}, usado resultado da CAIXA`); }
     }
     if (j && j.data === data && (j.dezenas || []).length) jogos.push(normaliza(jogo, j));

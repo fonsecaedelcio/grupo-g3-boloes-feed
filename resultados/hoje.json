@@ -1,7 +1,153 @@
 {
-  "data": "29/11/2026",
-  "titulo": "domingo, 29/11",
-  "gerado": "2026-11-29T23:19:04.280Z",
-  "jogos": [],
-  "lojas": {}
+  "data": "30/11/2026",
+  "titulo": "segunda-feira, 30/11",
+  "gerado": "2026-12-01T08:01:00.243Z",
+  "jogos": [
+    {
+      "jogo": "lotofacil",
+      "concurso": 3842,
+      "dezenas": [
+        "03",
+        "04",
+        "06",
+        "08",
+        "09",
+        "10",
+        "12",
+        "13",
+        "14",
+        "15",
+        "18",
+        "20",
+        "21",
+        "23",
+        "24"
+      ],
+      "extra": "",
+      "acumulou": false,
+      "proximo": 2000000,
+      "ganhadores": 1,
+      "premio": 1534356.11
+    },
+    {
+      "jogo": "quina",
+      "concurso": 7174,
+      "dezenas": [
+        "02",
+        "31",
+        "33",
+        "35",
+        "76"
+      ],
+      "extra": "",
+      "acumulou": true,
+      "proximo": 1300000,
+      "ganhadores": 0,
+      "premio": 0
+    },
+    {
+      "jogo": "diadesorte",
+      "concurso": 1360,
+      "dezenas": [
+        "02",
+        "11",
+        "15",
+        "24",
+        "26",
+        "27",
+        "30"
+      ],
+      "extra": "Mês: Outubro",
+      "acumulou": true,
+      "proximo": 900000,
+      "ganhadores": 0,
+      "premio": 0
+    },
+    {
+      "jogo": "lotomania",
+      "concurso": 3005,
+      "dezenas": [
+        "05",
+        "08",
+        "15",
+        "16",
+        "19",
+        "30",
+        "34",
+        "45",
+        "46",
+        "52",
+        "57",
+        "58",
+        "74",
+        "75",
+        "80",
+        "84",
+        "85",
+        "92",
+        "93",
+        "96"
+      ],
+      "extra": "",
+      "acumulou": true,
+      "proximo": 5000000,
+      "ganhadores": 0,
+      "premio": 0
+    },
+    {
+      "jogo": "duplasena",
+      "concurso": 3038,
+      "dezenas": [
+        "03",
+        "10",
+        "28",
+        "34",
+        "40",
+        "44",
+        "02",
+        "08",
+        "10",
+        "21",
+        "26",
+        "35"
+      ],
+      "extra": "1º e 2º sorteio",
+      "acumulou": true,
+      "proximo": 17000000,
+      "ganhadores": 0,
+      "premio": 0
+    },
+    {
+      "jogo": "supersete",
+      "concurso": 928,
+      "dezenas": [
+        "7",
+        "1",
+        "4",
+        "3",
+        "6",
+        "7",
+        "2"
+      ],
+      "extra": "",
+      "acumulou": true,
+      "proximo": 900000,
+      "ganhadores": 0,
+      "premio": 0
+    }
+  ],
+  "lojas": {
+    "tomazini": {
+      "arquivo": "resultados/tomazini.jpg",
+      "legenda": "🎯 Resultados de segunda-feira, 30/11\nDupla Sena acumulou: R$ 17.000.000,00 estimados para o próximo concurso!\n\n• Lotofácil (concurso 3842): saiu! 1 aposta ganhadora, R$ 1.534.356,11\n• Quina (concurso 7174): acumulou! Estimativa do próximo concurso: R$ 1.300.000,00\n• Dia de Sorte (concurso 1360): acumulou! Estimativa do próximo concurso: R$ 900.000,00\n• Lotomania (concurso 3005): acumulou! Estimativa do próximo concurso: R$ 5.000.000,00\n• Dupla Sena (concurso 3038): acumulou! Estimativa do próximo concurso: R$ 17.000.000,00\n• Super Sete (concurso 928): acumulou! Estimativa do próximo concurso: R$ 900.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511978962327\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 013979\n\n📍 Av. Boturussu, 2074 · Centro de Ermelino Matarazzo\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+    },
+    "praca-xi": {
+      "arquivo": "resultados/praca-xi.jpg",
+      "legenda": "🎯 Resultados de segunda-feira, 30/11\nDupla Sena acumulou: R$ 17.000.000,00 estimados para o próximo concurso!\n\n• Lotofácil (concurso 3842): saiu! 1 aposta ganhadora, R$ 1.534.356,11\n• Quina (concurso 7174): acumulou! Estimativa do próximo concurso: R$ 1.300.000,00\n• Dia de Sorte (concurso 1360): acumulou! Estimativa do próximo concurso: R$ 900.000,00\n• Lotomania (concurso 3005): acumulou! Estimativa do próximo concurso: R$ 5.000.000,00\n• Dupla Sena (concurso 3038): acumulou! Estimativa do próximo concurso: R$ 17.000.000,00\n• Super Sete (concurso 928): acumulou! Estimativa do próximo concurso: R$ 900.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511960480263\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 020665\n\n📍 Praça Rev. Mattathias Gomes dos Santos, 8 · Praça 11\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+    },
+    "we": {
+      "arquivo": "resultados/we.jpg",
+      "legenda": "🎯 Resultados de segunda-feira, 30/11\nDupla Sena acumulou: R$ 17.000.000,00 estimados para o próximo concurso!\n\n• Lotofácil (concurso 3842): saiu! 1 aposta ganhadora, R$ 1.534.356,11\n• Quina (concurso 7174): acumulou! Estimativa do próximo concurso: R$ 1.300.000,00\n• Dia de Sorte (concurso 1360): acumulou! Estimativa do próximo concurso: R$ 900.000,00\n• Lotomania (concurso 3005): acumulou! Estimativa do próximo concurso: R$ 5.000.000,00\n• Dupla Sena (concurso 3038): acumulou! Estimativa do próximo concurso: R$ 17.000.000,00\n• Super Sete (concurso 928): acumulou! Estimativa do próximo concurso: R$ 900.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511976589981\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 002484\n\n📍 Estrada do Lageado Velho, 1013 · Guaianazes\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+    }
+  }
 }

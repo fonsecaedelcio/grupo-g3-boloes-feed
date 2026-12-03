@@ -2,17 +2,20 @@
   "version": 1,
   "source": "CAIXA Loterias",
   "collector": "pc-n8n",
-  "attemptedAt": "2026-12-03T03:00:01.298Z",
-  "freshUnits": 3,
-  "failedUnits": [],
+  "attemptedAt": "2026-12-03T03:10:01.253Z",
+  "freshUnits": 1,
+  "failedUnits": [
+    "2484",
+    "13979"
+  ],
   "units": {
     "2484": {
       "id": "2484",
       "slug": "we",
       "name": "Casa Lotérica WE",
-      "attemptedAt": "2026-12-03T03:00:01.298Z",
+      "attemptedAt": "2026-12-03T03:10:01.253Z",
       "fetchedAt": "2026-12-03T03:00:01.703Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODI2OTEwMTA7MTA3Nzk7",
@@ -209,15 +212,16 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "error": "resposta sem cotas"
     },
     "13979": {
       "id": "13979",
       "slug": "tomazini",
       "name": "Lotérica Tomazini",
-      "attemptedAt": "2026-12-03T03:00:02.224Z",
+      "attemptedAt": "2026-12-03T03:10:07.014Z",
       "fetchedAt": "2026-12-03T03:00:02.801Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs3MzU2ODUzMjY7MTA3ODA7",
@@ -609,14 +613,15 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "error": "resposta sem cotas"
     },
     "20665": {
       "id": "20665",
       "slug": "praca-xi",
       "name": "Praça XI · Shiaku",
-      "attemptedAt": "2026-12-03T03:00:01.703Z",
-      "fetchedAt": "2026-12-03T03:00:02.224Z",
+      "attemptedAt": "2026-12-03T03:10:06.677Z",
+      "fetchedAt": "2026-12-03T03:10:07.014Z",
       "stale": false,
       "offers": [
         {
@@ -629,110 +634,6 @@
           "numeros": 10,
           "disponiveis": 24,
           "total": 30,
-          "cidade": "SAO PAULO",
-          "uf": "SP"
-        },
-        {
-          "id": "MjAyNjsxMTs2ODkyMzI0MDM7MTA3ODA7",
-          "concurso": 3100,
-          "modalidade": "MEGA_SENA",
-          "premio": 1000000000,
-          "valor": 113.4,
-          "apostas": 10,
-          "numeros": 8,
-          "disponiveis": 19,
-          "total": 20,
-          "cidade": "SAO PAULO",
-          "uf": "SP"
-        },
-        {
-          "id": "MjAyNjsxMjs3OTU4NjcyMDM7MTA4MDg7",
-          "concurso": 3094,
-          "modalidade": "MEGA_SENA",
-          "premio": 96000000,
-          "valor": 10.14,
-          "apostas": 5,
-          "numeros": 6,
-          "disponiveis": 3,
-          "total": 4,
-          "cidade": "SAO PAULO",
-          "uf": "SP"
-        },
-        {
-          "id": "MjAyNjsxMTs1ODMxNTM2MDE7MTA3Nzk7",
-          "concurso": 3100,
-          "modalidade": "MEGA_SENA",
-          "premio": 1000000000,
-          "valor": 556.08,
-          "apostas": 1,
-          "numeros": 13,
-          "disponiveis": 23,
-          "total": 25,
-          "cidade": "SAO PAULO",
-          "uf": "SP"
-        },
-        {
-          "id": "MjAyNjsxMjs3OTU4NjcyMDg7MTA4MDg7",
-          "concurso": 2476,
-          "modalidade": "TIMEMANIA",
-          "premio": 32500000,
-          "valor": 11.82,
-          "apostas": 15,
-          "numeros": 10,
-          "disponiveis": 6,
-          "total": 6,
-          "cidade": "SAO PAULO",
-          "uf": "SP"
-        },
-        {
-          "id": "MjAyNjsxMjs3OTU4NjcyMDU7MTA4MDg7",
-          "concurso": 3094,
-          "modalidade": "MEGA_SENA",
-          "premio": 96000000,
-          "valor": 12.68,
-          "apostas": 2,
-          "numeros": 7,
-          "disponiveis": 8,
-          "total": 9,
-          "cidade": "SAO PAULO",
-          "uf": "SP"
-        },
-        {
-          "id": "MjAyNjsxMjs3OTU4NjcyMDI7MTA4MDg7",
-          "concurso": 3094,
-          "modalidade": "MEGA_SENA",
-          "premio": 96000000,
-          "valor": 10.14,
-          "apostas": 5,
-          "numeros": 6,
-          "disponiveis": 2,
-          "total": 4,
-          "cidade": "SAO PAULO",
-          "uf": "SP"
-        },
-        {
-          "id": "MjAyNjsxMTs1ODMxNTM2MDI7MTA3Nzk7",
-          "concurso": 3100,
-          "modalidade": "MEGA_SENA",
-          "premio": 1000000000,
-          "valor": 320.76,
-          "apostas": 3,
-          "numeros": 11,
-          "disponiveis": 34,
-          "total": 35,
-          "cidade": "SAO PAULO",
-          "uf": "SP"
-        },
-        {
-          "id": "MjAyNjsxMjs3OTU4NjcyMDE7MTA4MDg7",
-          "concurso": 3094,
-          "modalidade": "MEGA_SENA",
-          "premio": 96000000,
-          "valor": 10.14,
-          "apostas": 5,
-          "numeros": 6,
-          "disponiveis": 2,
-          "total": 4,
           "cidade": "SAO PAULO",
           "uf": "SP"
         },
@@ -750,7 +651,7 @@
           "uf": "SP"
         },
         {
-          "id": "MjAyNjsxMjs3OTU4NjcyMDY7MTA4MDg7",
+          "id": "MjAyNjsxMjs3OTU4NjcyMDU7MTA4MDg7",
           "concurso": 3094,
           "modalidade": "MEGA_SENA",
           "premio": 96000000,
@@ -763,15 +664,54 @@
           "uf": "SP"
         },
         {
-          "id": "MjAyNjsxMTs2ODkyMzI0MDI7MTA3ODA7",
+          "id": "MjAyNjsxMTs1ODMxNTM2MDE7MTA3Nzk7",
           "concurso": 3100,
           "modalidade": "MEGA_SENA",
           "premio": 1000000000,
-          "valor": 28.35,
+          "valor": 556.08,
+          "apostas": 1,
+          "numeros": 13,
+          "disponiveis": 23,
+          "total": 25,
+          "cidade": "SAO PAULO",
+          "uf": "SP"
+        },
+        {
+          "id": "MjAyNjsxMTs2ODkyMzI0MDM7MTA3ODA7",
+          "concurso": 3100,
+          "modalidade": "MEGA_SENA",
+          "premio": 1000000000,
+          "valor": 113.4,
+          "apostas": 10,
+          "numeros": 8,
+          "disponiveis": 19,
+          "total": 20,
+          "cidade": "SAO PAULO",
+          "uf": "SP"
+        },
+        {
+          "id": "MjAyNjsxMjs3OTU4NjcyMDE7MTA4MDg7",
+          "concurso": 3094,
+          "modalidade": "MEGA_SENA",
+          "premio": 96000000,
+          "valor": 10.14,
           "apostas": 5,
-          "numeros": 7,
-          "disponiveis": 10,
-          "total": 10,
+          "numeros": 6,
+          "disponiveis": 2,
+          "total": 4,
+          "cidade": "SAO PAULO",
+          "uf": "SP"
+        },
+        {
+          "id": "MjAyNjsxMjs3OTU4NjcyMDI7MTA4MDg7",
+          "concurso": 3094,
+          "modalidade": "MEGA_SENA",
+          "premio": 96000000,
+          "valor": 10.14,
+          "apostas": 5,
+          "numeros": 6,
+          "disponiveis": 2,
+          "total": 4,
           "cidade": "SAO PAULO",
           "uf": "SP"
         },
@@ -789,15 +729,80 @@
           "uf": "SP"
         },
         {
-          "id": "MjAyNjsxMTs1ODMxNTM2MDM7MTA3Nzk7",
+          "id": "MjAyNjsxMjs3OTU4NjcyMDM7MTA4MDg7",
+          "concurso": 3094,
+          "modalidade": "MEGA_SENA",
+          "premio": 96000000,
+          "valor": 10.14,
+          "apostas": 5,
+          "numeros": 6,
+          "disponiveis": 3,
+          "total": 4,
+          "cidade": "SAO PAULO",
+          "uf": "SP"
+        },
+        {
+          "id": "MjAyNjsxMjs3OTU4NjcyMDY7MTA4MDg7",
+          "concurso": 3094,
+          "modalidade": "MEGA_SENA",
+          "premio": 96000000,
+          "valor": 12.68,
+          "apostas": 2,
+          "numeros": 7,
+          "disponiveis": 8,
+          "total": 9,
+          "cidade": "SAO PAULO",
+          "uf": "SP"
+        },
+        {
+          "id": "MjAyNjsxMjs3OTU4NjcyMDg7MTA4MDg7",
+          "concurso": 2476,
+          "modalidade": "TIMEMANIA",
+          "premio": 32500000,
+          "valor": 11.82,
+          "apostas": 15,
+          "numeros": 10,
+          "disponiveis": 6,
+          "total": 6,
+          "cidade": "SAO PAULO",
+          "uf": "SP"
+        },
+        {
+          "id": "MjAyNjsxMTs1ODMxNTM2MDI7MTA3Nzk7",
           "concurso": 3100,
           "modalidade": "MEGA_SENA",
           "premio": 1000000000,
-          "valor": 374.6,
-          "apostas": 2,
-          "numeros": 12,
-          "disponiveis": 39,
-          "total": 40,
+          "valor": 320.76,
+          "apostas": 3,
+          "numeros": 11,
+          "disponiveis": 34,
+          "total": 35,
+          "cidade": "SAO PAULO",
+          "uf": "SP"
+        },
+        {
+          "id": "MjAyNjsxMjs3OTU4NjcyMTI7MTA4MDg7",
+          "concurso": 3094,
+          "modalidade": "MEGA_SENA",
+          "premio": 96000000,
+          "valor": 16.2,
+          "apostas": 1,
+          "numeros": 8,
+          "disponiveis": 13,
+          "total": 14,
+          "cidade": "SAO PAULO",
+          "uf": "SP"
+        },
+        {
+          "id": "MjAyNjsxMTs2ODkyMzI0MDI7MTA3ODA7",
+          "concurso": 3100,
+          "modalidade": "MEGA_SENA",
+          "premio": 1000000000,
+          "valor": 28.35,
+          "apostas": 5,
+          "numeros": 7,
+          "disponiveis": 10,
+          "total": 10,
           "cidade": "SAO PAULO",
           "uf": "SP"
         },
@@ -815,21 +820,21 @@
           "uf": "SP"
         },
         {
-          "id": "MjAyNjsxMjs3OTU4NjcyMTI7MTA4MDg7",
-          "concurso": 3094,
+          "id": "MjAyNjsxMTs1ODMxNTM2MDM7MTA3Nzk7",
+          "concurso": 3100,
           "modalidade": "MEGA_SENA",
-          "premio": 96000000,
-          "valor": 16.2,
-          "apostas": 1,
-          "numeros": 8,
-          "disponiveis": 13,
-          "total": 14,
+          "premio": 1000000000,
+          "valor": 374.6,
+          "apostas": 2,
+          "numeros": 12,
+          "disponiveis": 39,
+          "total": 40,
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
       ]
     }
   },
-  "complete": true,
-  "generatedAt": "2026-12-03T03:00:02.801Z"
+  "complete": false,
+  "generatedAt": "2026-12-03T03:10:12.247Z"
 }

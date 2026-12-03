@@ -1,100 +1,154 @@
 {
-  "data": "01/12/2026",
-  "titulo": "terça-feira, 01/12",
-  "gerado": "2026-12-02T11:23:39.576Z",
+  "data": "02/12/2026",
+  "titulo": "quarta-feira, 02/12",
+  "gerado": "2026-12-03T08:01:22.243Z",
   "jogos": [
     {
-      "jogo": "megasena",
-      "concurso": 3093,
+      "jogo": "maismilionaria",
+      "concurso": 412,
       "dezenas": [
-        "09",
+        "04",
         "11",
-        "20",
-        "32",
+        "36",
         "40",
-        "49"
+        "49",
+        "50"
       ],
-      "extra": "",
+      "extra": "Trevos: 2 e 6",
       "acumulou": true,
-      "proximo": 96000000,
+      "proximo": 121000000,
       "ganhadores": 0,
       "premio": 0
     },
     {
       "jogo": "lotofacil",
-      "concurso": 3843,
+      "concurso": 3844,
       "dezenas": [
-        "02",
         "03",
         "04",
         "05",
         "06",
         "07",
-        "08",
         "09",
         "10",
-        "11",
+        "12",
         "13",
-        "16",
+        "15",
+        "18",
         "21",
-        "24",
-        "25"
+        "22",
+        "23",
+        "24"
       ],
       "extra": "",
       "acumulou": false,
       "proximo": 2000000,
       "ganhadores": 1,
-      "premio": 1847441.62
+      "premio": 1503378.54
     },
     {
       "jogo": "quina",
-      "concurso": 7175,
+      "concurso": 7176,
       "dezenas": [
-        "28",
-        "36",
-        "54",
-        "59",
-        "69"
+        "05",
+        "14",
+        "30",
+        "37",
+        "61"
       ],
       "extra": "",
       "acumulou": true,
-      "proximo": 2000000,
+      "proximo": 2500000,
       "ganhadores": 0,
       "premio": 0
     },
     {
       "jogo": "diadesorte",
-      "concurso": 1361,
+      "concurso": 1362,
       "dezenas": [
         "04",
+        "07",
         "11",
-        "16",
-        "18",
+        "12",
         "23",
-        "27",
-        "28"
+        "24",
+        "29"
       ],
-      "extra": "Mês: Outubro",
+      "extra": "Mês: Fevereiro",
       "acumulou": true,
-      "proximo": 1200000,
+      "proximo": 1400000,
       "ganhadores": 0,
       "premio": 0
     },
     {
-      "jogo": "timemania",
-      "concurso": 2475,
+      "jogo": "lotomania",
+      "concurso": 3006,
       "dezenas": [
-        "09",
+        "01",
+        "02",
+        "07",
+        "12",
         "13",
+        "14",
+        "20",
         "21",
-        "23",
+        "28",
+        "38",
+        "50",
         "59",
-        "61",
-        "68"
+        "62",
+        "65",
+        "81",
+        "83",
+        "84",
+        "86",
+        "91",
+        "97"
       ],
-      "extra": "Time: VASCO DA GAMA/RJ",
+      "extra": "",
+      "acumulou": false,
+      "proximo": 500000,
+      "ganhadores": 1,
+      "premio": 5049554.54
+    },
+    {
+      "jogo": "duplasena",
+      "concurso": 3039,
+      "dezenas": [
+        "04",
+        "15",
+        "16",
+        "18",
+        "20",
+        "39",
+        "01",
+        "10",
+        "28",
+        "33",
+        "37",
+        "40"
+      ],
+      "extra": "1º e 2º sorteio",
       "acumulou": true,
-      "proximo": 32500000,
+      "proximo": 17700000,
+      "ganhadores": 0,
+      "premio": 0
+    },
+    {
+      "jogo": "supersete",
+      "concurso": 929,
+      "dezenas": [
+        "4",
+        "5",
+        "0",
+        "2",
+        "0",
+        "3",
+        "4"
+      ],
+      "extra": "",
+      "acumulou": true,
+      "proximo": 1000000,
       "ganhadores": 0,
       "premio": 0
     }
@@ -102,15 +156,15 @@
   "lojas": {
     "tomazini": {
       "arquivo": "resultados/tomazini.jpg",
-      "legenda": "🎯 Resultados de terça-feira, 01/12\nMega-Sena acumulou: R$ 96.000.000,00 estimados para o próximo concurso!\n\n• Mega-Sena (concurso 3093): acumulou! Estimativa do próximo concurso: R$ 96.000.000,00\n• Lotofácil (concurso 3843): saiu! 1 aposta ganhadora, R$ 1.847.441,62\n• Quina (concurso 7175): acumulou! Estimativa do próximo concurso: R$ 2.000.000,00\n• Dia de Sorte (concurso 1361): acumulou! Estimativa do próximo concurso: R$ 1.200.000,00\n• Timemania (concurso 2475): acumulou! Estimativa do próximo concurso: R$ 32.500.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511978962327\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 013979\n\n📍 Av. Boturussu, 2074 · Centro de Ermelino Matarazzo\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+      "legenda": "🎯 Resultados de quarta-feira, 02/12\n+Milionária acumulou: R$ 121.000.000,00 estimados para o próximo concurso!\n\n• +Milionária (concurso 412): acumulou! Estimativa do próximo concurso: R$ 121.000.000,00\n• Lotofácil (concurso 3844): saiu! 1 aposta ganhadora, R$ 1.503.378,54\n• Quina (concurso 7176): acumulou! Estimativa do próximo concurso: R$ 2.500.000,00\n• Dia de Sorte (concurso 1362): acumulou! Estimativa do próximo concurso: R$ 1.400.000,00\n• Lotomania (concurso 3006): saiu! 1 aposta ganhadora, R$ 5.049.554,54\n• Dupla Sena (concurso 3039): acumulou! Estimativa do próximo concurso: R$ 17.700.000,00\n• Super Sete (concurso 929): acumulou! Estimativa do próximo concurso: R$ 1.000.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511978962327\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 013979\n\n📍 Av. Boturussu, 2074 · Centro de Ermelino Matarazzo\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
     },
     "praca-xi": {
       "arquivo": "resultados/praca-xi.jpg",
-      "legenda": "🎯 Resultados de terça-feira, 01/12\nMega-Sena acumulou: R$ 96.000.000,00 estimados para o próximo concurso!\n\n• Mega-Sena (concurso 3093): acumulou! Estimativa do próximo concurso: R$ 96.000.000,00\n• Lotofácil (concurso 3843): saiu! 1 aposta ganhadora, R$ 1.847.441,62\n• Quina (concurso 7175): acumulou! Estimativa do próximo concurso: R$ 2.000.000,00\n• Dia de Sorte (concurso 1361): acumulou! Estimativa do próximo concurso: R$ 1.200.000,00\n• Timemania (concurso 2475): acumulou! Estimativa do próximo concurso: R$ 32.500.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511960480263\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 020665\n\n📍 Praça Rev. Mattathias Gomes dos Santos, 8 · Praça 11\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+      "legenda": "🎯 Resultados de quarta-feira, 02/12\n+Milionária acumulou: R$ 121.000.000,00 estimados para o próximo concurso!\n\n• +Milionária (concurso 412): acumulou! Estimativa do próximo concurso: R$ 121.000.000,00\n• Lotofácil (concurso 3844): saiu! 1 aposta ganhadora, R$ 1.503.378,54\n• Quina (concurso 7176): acumulou! Estimativa do próximo concurso: R$ 2.500.000,00\n• Dia de Sorte (concurso 1362): acumulou! Estimativa do próximo concurso: R$ 1.400.000,00\n• Lotomania (concurso 3006): saiu! 1 aposta ganhadora, R$ 5.049.554,54\n• Dupla Sena (concurso 3039): acumulou! Estimativa do próximo concurso: R$ 17.700.000,00\n• Super Sete (concurso 929): acumulou! Estimativa do próximo concurso: R$ 1.000.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511960480263\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 020665\n\n📍 Praça Rev. Mattathias Gomes dos Santos, 8 · Praça 11\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
     },
     "we": {
       "arquivo": "resultados/we.jpg",
-      "legenda": "🎯 Resultados de terça-feira, 01/12\nMega-Sena acumulou: R$ 96.000.000,00 estimados para o próximo concurso!\n\n• Mega-Sena (concurso 3093): acumulou! Estimativa do próximo concurso: R$ 96.000.000,00\n• Lotofácil (concurso 3843): saiu! 1 aposta ganhadora, R$ 1.847.441,62\n• Quina (concurso 7175): acumulou! Estimativa do próximo concurso: R$ 2.000.000,00\n• Dia de Sorte (concurso 1361): acumulou! Estimativa do próximo concurso: R$ 1.200.000,00\n• Timemania (concurso 2475): acumulou! Estimativa do próximo concurso: R$ 32.500.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511976589981\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 002484\n\n📍 Estrada do Lageado Velho, 1013 · Guaianazes\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+      "legenda": "🎯 Resultados de quarta-feira, 02/12\n+Milionária acumulou: R$ 121.000.000,00 estimados para o próximo concurso!\n\n• +Milionária (concurso 412): acumulou! Estimativa do próximo concurso: R$ 121.000.000,00\n• Lotofácil (concurso 3844): saiu! 1 aposta ganhadora, R$ 1.503.378,54\n• Quina (concurso 7176): acumulou! Estimativa do próximo concurso: R$ 2.500.000,00\n• Dia de Sorte (concurso 1362): acumulou! Estimativa do próximo concurso: R$ 1.400.000,00\n• Lotomania (concurso 3006): saiu! 1 aposta ganhadora, R$ 5.049.554,54\n• Dupla Sena (concurso 3039): acumulou! Estimativa do próximo concurso: R$ 17.700.000,00\n• Super Sete (concurso 929): acumulou! Estimativa do próximo concurso: R$ 1.000.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511976589981\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 002484\n\n📍 Estrada do Lageado Velho, 1013 · Guaianazes\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
     }
   }
 }

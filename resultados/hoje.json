@@ -1,7 +1,110 @@
 {
   "data": "09/12/2026",
   "titulo": "quarta-feira, 09/12",
-  "gerado": "2026-12-11T01:34:05.979Z",
-  "jogos": [],
-  "lojas": {}
+  "gerado": "2026-12-11T02:57:13.746Z",
+  "jogos": [
+    {
+      "jogo": "maismilionaria",
+      "concurso": 414,
+      "dezenas": [
+        "07",
+        "25",
+        "30",
+        "31",
+        "38",
+        "46"
+      ],
+      "extra": "Trevos: 2 e 4",
+      "acumulou": true,
+      "proximo": 124000000,
+      "ganhadores": 0,
+      "premio": 0
+    },
+    {
+      "jogo": "lotomania",
+      "concurso": 3009,
+      "dezenas": [
+        "00",
+        "02",
+        "11",
+        "12",
+        "14",
+        "19",
+        "20",
+        "30",
+        "34",
+        "38",
+        "50",
+        "56",
+        "62",
+        "65",
+        "66",
+        "68",
+        "70",
+        "72",
+        "89",
+        "96"
+      ],
+      "extra": "",
+      "acumulou": true,
+      "proximo": 2500000,
+      "ganhadores": 0,
+      "premio": 0
+    },
+    {
+      "jogo": "duplasena",
+      "concurso": 3042,
+      "dezenas": [
+        "03",
+        "04",
+        "10",
+        "21",
+        "45",
+        "48",
+        "02",
+        "06",
+        "12",
+        "27",
+        "35",
+        "43"
+      ],
+      "extra": "1º e 2º sorteio",
+      "acumulou": true,
+      "proximo": 19800000,
+      "ganhadores": 0,
+      "premio": 0
+    },
+    {
+      "jogo": "supersete",
+      "concurso": 932,
+      "dezenas": [
+        "0",
+        "8",
+        "5",
+        "9",
+        "1",
+        "0",
+        "0"
+      ],
+      "extra": "",
+      "acumulou": true,
+      "proximo": 1300000,
+      "ganhadores": 0,
+      "premio": 0
+    }
+  ],
+  "lojas": {
+    "tomazini": {
+      "arquivo": "resultados/tomazini.jpg",
+      "legenda": "🎯 Resultados de quarta-feira, 09/12\n+Milionária acumulou: R$ 124.000.000,00 estimados para o próximo concurso!\n\n• +Milionária (concurso 414): acumulou! Estimativa do próximo concurso: R$ 124.000.000,00\n• Lotomania (concurso 3009): acumulou! Estimativa do próximo concurso: R$ 2.500.000,00\n• Dupla Sena (concurso 3042): acumulou! Estimativa do próximo concurso: R$ 19.800.000,00\n• Super Sete (concurso 932): acumulou! Estimativa do próximo concurso: R$ 1.300.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511978962327\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 013979\n\n📍 Av. Boturussu, 2074 · Centro de Ermelino Matarazzo\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+    },
+    "praca-xi": {
+      "arquivo": "resultados/praca-xi.jpg",
+      "legenda": "🎯 Resultados de quarta-feira, 09/12\n+Milionária acumulou: R$ 124.000.000,00 estimados para o próximo concurso!\n\n• +Milionária (concurso 414): acumulou! Estimativa do próximo concurso: R$ 124.000.000,00\n• Lotomania (concurso 3009): acumulou! Estimativa do próximo concurso: R$ 2.500.000,00\n• Dupla Sena (concurso 3042): acumulou! Estimativa do próximo concurso: R$ 19.800.000,00\n• Super Sete (concurso 932): acumulou! Estimativa do próximo concurso: R$ 1.300.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511960480263\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 020665\n\n📍 Praça Rev. Mattathias Gomes dos Santos, 8 · Praça 11\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+    },
+    "we": {
+      "arquivo": "resultados/we.jpg",
+      "legenda": "🎯 Resultados de quarta-feira, 09/12\n+Milionária acumulou: R$ 124.000.000,00 estimados para o próximo concurso!\n\n• +Milionária (concurso 414): acumulou! Estimativa do próximo concurso: R$ 124.000.000,00\n• Lotomania (concurso 3009): acumulou! Estimativa do próximo concurso: R$ 2.500.000,00\n• Dupla Sena (concurso 3042): acumulou! Estimativa do próximo concurso: R$ 19.800.000,00\n• Super Sete (concurso 932): acumulou! Estimativa do próximo concurso: R$ 1.300.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511976589981\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 002484\n\n📍 Estrada do Lageado Velho, 1013 · Guaianazes\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+    }
+  }
 }

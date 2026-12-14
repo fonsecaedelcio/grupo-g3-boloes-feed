@@ -1,7 +1,7 @@
 {
   "data": "13/12/2026",
   "titulo": "domingo, 13/12",
-  "gerado": "2026-12-13T16:11:13.327Z",
+  "gerado": "2026-12-14T05:38:12.422Z",
   "jogos": [
     {
       "jogo": "megasena",
@@ -63,6 +63,24 @@
       "premio": 0
     },
     {
+      "jogo": "diadesorte",
+      "concurso": 1371,
+      "dezenas": [
+        "01",
+        "04",
+        "05",
+        "06",
+        "10",
+        "13",
+        "24"
+      ],
+      "extra": "Mês: Setembro",
+      "acumulou": true,
+      "proximo": 1200000,
+      "ganhadores": 0,
+      "premio": 0
+    },
+    {
       "jogo": "timemania",
       "concurso": 2480,
       "dezenas": [
@@ -84,15 +102,15 @@
   "lojas": {
     "tomazini": {
       "arquivo": "resultados/tomazini.jpg",
-      "legenda": "🎯 Resultados de domingo, 13/12\nTimemania acumulou: R$ 36.200.000,00 estimados para o próximo concurso!\n\n• Mega-Sena (concurso 3098): acumulou! Estimativa do próximo concurso: R$ 16.000.000,00\n• Lotofácil (concurso 3853): saiu! 1 aposta ganhadora, R$ 1.544.866,49\n• Quina (concurso 7185): acumulou! Estimativa do próximo concurso: R$ 15.200.000,00\n• Timemania (concurso 2480): acumulou! Estimativa do próximo concurso: R$ 36.200.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511978962327\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 013979\n\n📍 Av. Boturussu, 2074 · Centro de Ermelino Matarazzo\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+      "legenda": "🎯 Resultados de domingo, 13/12\nTimemania acumulou: R$ 36.200.000,00 estimados para o próximo concurso!\n\n• Mega-Sena (concurso 3098): acumulou! Estimativa do próximo concurso: R$ 16.000.000,00\n• Lotofácil (concurso 3853): saiu! 1 aposta ganhadora, R$ 1.544.866,49\n• Quina (concurso 7185): acumulou! Estimativa do próximo concurso: R$ 15.200.000,00\n• Dia de Sorte (concurso 1371): acumulou! Estimativa do próximo concurso: R$ 1.200.000,00\n• Timemania (concurso 2480): acumulou! Estimativa do próximo concurso: R$ 36.200.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511978962327\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 013979\n\n📍 Av. Boturussu, 2074 · Centro de Ermelino Matarazzo\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
     },
     "praca-xi": {
       "arquivo": "resultados/praca-xi.jpg",
-      "legenda": "🎯 Resultados de domingo, 13/12\nTimemania acumulou: R$ 36.200.000,00 estimados para o próximo concurso!\n\n• Mega-Sena (concurso 3098): acumulou! Estimativa do próximo concurso: R$ 16.000.000,00\n• Lotofácil (concurso 3853): saiu! 1 aposta ganhadora, R$ 1.544.866,49\n• Quina (concurso 7185): acumulou! Estimativa do próximo concurso: R$ 15.200.000,00\n• Timemania (concurso 2480): acumulou! Estimativa do próximo concurso: R$ 36.200.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511960480263\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 020665\n\n📍 Praça Rev. Mattathias Gomes dos Santos, 8 · Praça 11\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+      "legenda": "🎯 Resultados de domingo, 13/12\nTimemania acumulou: R$ 36.200.000,00 estimados para o próximo concurso!\n\n• Mega-Sena (concurso 3098): acumulou! Estimativa do próximo concurso: R$ 16.000.000,00\n• Lotofácil (concurso 3853): saiu! 1 aposta ganhadora, R$ 1.544.866,49\n• Quina (concurso 7185): acumulou! Estimativa do próximo concurso: R$ 15.200.000,00\n• Dia de Sorte (concurso 1371): acumulou! Estimativa do próximo concurso: R$ 1.200.000,00\n• Timemania (concurso 2480): acumulou! Estimativa do próximo concurso: R$ 36.200.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511960480263\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 020665\n\n📍 Praça Rev. Mattathias Gomes dos Santos, 8 · Praça 11\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
     },
     "we": {
       "arquivo": "resultados/we.jpg",
-      "legenda": "🎯 Resultados de domingo, 13/12\nTimemania acumulou: R$ 36.200.000,00 estimados para o próximo concurso!\n\n• Mega-Sena (concurso 3098): acumulou! Estimativa do próximo concurso: R$ 16.000.000,00\n• Lotofácil (concurso 3853): saiu! 1 aposta ganhadora, R$ 1.544.866,49\n• Quina (concurso 7185): acumulou! Estimativa do próximo concurso: R$ 15.200.000,00\n• Timemania (concurso 2480): acumulou! Estimativa do próximo concurso: R$ 36.200.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511976589981\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 002484\n\n📍 Estrada do Lageado Velho, 1013 · Guaianazes\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+      "legenda": "🎯 Resultados de domingo, 13/12\nTimemania acumulou: R$ 36.200.000,00 estimados para o próximo concurso!\n\n• Mega-Sena (concurso 3098): acumulou! Estimativa do próximo concurso: R$ 16.000.000,00\n• Lotofácil (concurso 3853): saiu! 1 aposta ganhadora, R$ 1.544.866,49\n• Quina (concurso 7185): acumulou! Estimativa do próximo concurso: R$ 15.200.000,00\n• Dia de Sorte (concurso 1371): acumulou! Estimativa do próximo concurso: R$ 1.200.000,00\n• Timemania (concurso 2480): acumulou! Estimativa do próximo concurso: R$ 36.200.000,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511976589981\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 002484\n\n📍 Estrada do Lageado Velho, 1013 · Guaianazes\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
     }
   }
 }

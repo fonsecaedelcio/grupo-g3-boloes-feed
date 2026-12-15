@@ -55,6 +55,32 @@ const cheio = (v) => "R$ " + Number(v).toLocaleString("pt-BR", { minimumFraction
 // por horas (29/11: Mega-Sena 3092 já saíra, mas /megasena ainda mostrava a 3091
 // e o card do domingo não saiu). Se o último não é da data alvo e o próximo
 // concurso é dessa data, busca o concurso seguinte pelo número.
+// Converte o JSON oficial da CAIXA para o formato do site.
+function deCaixa(jogo, c) {
+  const tc = (c.nomeTimeCoracaoMesSorte || "").replace(/\u0000/g, "").trim();
+  return {
+    concurso: c.numero, data: c.dataApuracao, proximaData: c.dataProximoConcurso,
+    dezenas: [...(c.listaDezenas || []), ...(c.listaDezenasSegundoSorteio || [])],
+    trevos: c.trevosSorteados || [],
+    timeCoracao: jogo === "timemania" ? tc || null : null,
+    mesSorte: jogo === "diadesorte" ? tc || null : null,
+    premiacoes: (c.listaRateioPremio || []).map((p) => ({ faixa: p.faixa, ganhadores: p.numeroDeGanhadores, valorPremio: p.valorPremio })),
+    acumulou: !!c.acumulado,
+    valorEstimadoProximoConcurso: c.valorEstimadoProximoConcurso,
+  };
+}
+
+// Reserva 2: resultados lidos na CAIXA pelo PC (o robô da vitrine grava em
+// boloes.json, campo resultadosCaixa). Desde 05/12 a CAIXA responde 403 para os
+// servidores do GitHub e o site às vezes demora a atualizar; nesses dias
+// (ter 08/12, qui 10/12, sáb 12/12) o card saiu sem jogos e não foi publicado.
+let _pc;
+async function resultadosDoPC() {
+  if (_pc !== undefined) return _pc;
+  try { _pc = JSON.parse(await readFile(resolve(ROOT, "boloes.json"), "utf8")).resultadosCaixa || null; } catch { _pc = null; }
+  return _pc;
+}
+
 async function buscarCaixa(jogo, data) {
   const c = await buscarCaixaUrl(jogo, CAIXA + jogo);
   if (c && data && c.data !== data && c.proximaData === data && c.concurso) {
@@ -68,20 +94,7 @@ async function buscarCaixaUrl(jogo, url) {
   for (let t = 1; t <= 2; t++) {
     try {
       const r = await fetch(url, { headers: { accept: "application/json", "user-agent": "Mozilla/5.0" } });
-      if (r.ok) {
-        const c = await r.json();
-        const tc = (c.nomeTimeCoracaoMesSorte || "").replace(/\u0000/g, "").trim();
-        return {
-          concurso: c.numero, data: c.dataApuracao, proximaData: c.dataProximoConcurso,
-          dezenas: [...(c.listaDezenas || []), ...(c.listaDezenasSegundoSorteio || [])],
-          trevos: c.trevosSorteados || [],
-          timeCoracao: jogo === "timemania" ? tc || null : null,
-          mesSorte: jogo === "diadesorte" ? tc || null : null,
-          premiacoes: (c.listaRateioPremio || []).map((p) => ({ faixa: p.faixa, ganhadores: p.numeroDeGanhadores, valorPremio: p.valorPremio })),
-          acumulou: !!c.acumulado,
-          valorEstimadoProximoConcurso: c.valorEstimadoProximoConcurso,
-        };
-      }
+      if (r.ok) return deCaixa(jogo, await r.json());
       console.log(`CAIXA ${jogo}: HTTP ${r.status}`);
     } catch (e) { console.log(`CAIXA ${jogo}: ${e.message}`); }
     await new Promise((s) => setTimeout(s, 3000 * t));
@@ -213,6 +226,10 @@ async function main() {
   const jogos = [];
   for (const jogo of Object.keys(JOGOS)) {
     let j = await buscar(jogo);
+    if (!FIXTURES && (!j || j.data !== data)) {
+      const pc = (await resultadosDoPC())?.[jogo];
+      if (pc && pc.dataApuracao === data && (pc.listaDezenas || []).length) { j = deCaixa(jogo, pc); console.log(`${jogo}: site sem ${data}, usado resultado lido pelo PC`); }
+    }
     if (!FIXTURES && (!j || j.data !== data)) {
       const c = await buscarCaixa(jogo, data);
       if (c && c.data === data) { j = c; console.log(`${jogo}: site sem ${data}, usado resultado da CAIXA`); }

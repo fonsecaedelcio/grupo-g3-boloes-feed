@@ -182,6 +182,8 @@ export async function collect(previous, {
     freshUnits: 0,
     failedUnits: [],
     units: { ...(previous.units ?? {}) },
+    // Resultados lidos pelo PC (reserva do card de resultados): mantém ao regravar.
+    ...(previous.resultadosCaixa ? { resultadosCaixa: previous.resultadosCaixa } : {}),
   };
   let blockedStatus;
   for (const unit of units) {

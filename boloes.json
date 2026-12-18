@@ -1,18 +1,21 @@
 {
   "version": 1,
   "source": "CAIXA Loterias",
-  "collector": "pc-n8n",
-  "attemptedAt": "2026-12-18T04:00:01.257Z",
-  "freshUnits": 3,
-  "failedUnits": [],
+  "attemptedAt": "2026-12-18T04:09:30.763Z",
+  "freshUnits": 0,
+  "failedUnits": [
+    "2484",
+    "20665",
+    "13979"
+  ],
   "units": {
     "2484": {
       "id": "2484",
       "slug": "we",
       "name": "Casa Lotérica WE",
-      "attemptedAt": "2026-12-18T04:00:01.257Z",
+      "attemptedAt": "2026-12-18T04:09:30.763Z",
       "fetchedAt": "2026-12-18T04:00:02.504Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODI2OTEwMDE7MTA3Nzk7",
@@ -209,7 +212,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": false,
+      "error": "fonte oficial respondeu HTTP 403"
     },
     "13979": {
       "id": "13979",
@@ -217,7 +222,7 @@
       "name": "Lotérica Tomazini",
       "attemptedAt": "2026-12-18T04:00:02.719Z",
       "fetchedAt": "2026-12-18T04:00:03.145Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMjs3OTUzMDYxMDU7MTA4MjM7",
@@ -687,7 +692,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": true,
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     },
     "20665": {
       "id": "20665",
@@ -695,7 +702,7 @@
       "name": "Praça XI · Shiaku",
       "attemptedAt": "2026-12-18T04:00:02.504Z",
       "fetchedAt": "2026-12-18T04:00:02.719Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODMxNTM2MDc7MTA3Nzk7",
@@ -801,9 +808,11 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": true,
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     }
   },
-  "complete": true,
-  "generatedAt": "2026-12-18T04:00:03.145Z"
+  "complete": false,
+  "generatedAt": "2026-12-18T04:09:31.165Z"
 }

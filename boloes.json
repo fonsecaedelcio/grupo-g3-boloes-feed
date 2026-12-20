@@ -1,18 +1,21 @@
 {
   "version": 1,
   "source": "CAIXA Loterias",
-  "collector": "pc-n8n",
-  "attemptedAt": "2026-12-20T11:00:01.325Z",
-  "freshUnits": 3,
-  "failedUnits": [],
+  "attemptedAt": "2026-12-20T11:01:54.984Z",
+  "freshUnits": 0,
+  "failedUnits": [
+    "2484",
+    "20665",
+    "13979"
+  ],
   "units": {
     "2484": {
       "id": "2484",
       "slug": "we",
       "name": "Casa Lotérica WE",
-      "attemptedAt": "2026-12-20T11:00:01.325Z",
+      "attemptedAt": "2026-12-20T11:01:54.984Z",
       "fetchedAt": "2026-12-20T11:00:02.220Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODI2OTEwMDg7MTA3Nzk7",
@@ -209,7 +212,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": false,
+      "error": "fonte oficial respondeu HTTP 403"
     },
     "13979": {
       "id": "13979",
@@ -217,7 +222,7 @@
       "name": "Lotérica Tomazini",
       "attemptedAt": "2026-12-20T11:00:02.523Z",
       "fetchedAt": "2026-12-20T11:00:02.876Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs3MzU2ODUzMzc7MTA3ODA7",
@@ -570,7 +575,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": true,
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     },
     "20665": {
       "id": "20665",
@@ -578,7 +585,7 @@
       "name": "Praça XI · Shiaku",
       "attemptedAt": "2026-12-20T11:00:02.220Z",
       "fetchedAt": "2026-12-20T11:00:02.523Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs2ODkyMzI0MDM7MTA3ODA7",
@@ -684,7 +691,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": true,
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     }
   },
   "resultadosCaixa": {
@@ -925,6 +934,6 @@
     },
     "lidoEm": "2026-12-20T11:00:09.609Z"
   },
-  "complete": true,
-  "generatedAt": "2026-12-20T11:00:09.609Z"
+  "complete": false,
+  "generatedAt": "2026-12-20T11:01:55.432Z"
 }

@@ -1,10 +1,11 @@
 {
   "version": 1,
   "source": "CAIXA Loterias",
-  "collector": "pc-n8n",
-  "attemptedAt": "2026-12-24T04:30:01.251Z",
-  "freshUnits": 2,
+  "attemptedAt": "2026-12-24T04:33:25.008Z",
+  "freshUnits": 0,
   "failedUnits": [
+    "2484",
+    "20665",
     "13979"
   ],
   "units": {
@@ -12,9 +13,9 @@
       "id": "2484",
       "slug": "we",
       "name": "Casa Lotérica WE",
-      "attemptedAt": "2026-12-24T04:30:01.251Z",
+      "attemptedAt": "2026-12-24T04:33:25.008Z",
       "fetchedAt": "2026-12-24T04:30:02.022Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODI2OTEwMTE7MTA3Nzk7",
@@ -211,7 +212,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": false,
+      "error": "fonte oficial respondeu HTTP 403"
     },
     "13979": {
       "id": "13979",
@@ -561,7 +564,7 @@
         }
       ],
       "skipped": true,
-      "error": "Request failed with status code 429"
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     },
     "20665": {
       "id": "20665",
@@ -569,7 +572,7 @@
       "name": "Praça XI · Shiaku",
       "attemptedAt": "2026-12-24T04:30:02.022Z",
       "fetchedAt": "2026-12-24T04:30:02.237Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODMxNTM2MDM7MTA3Nzk7",
@@ -662,9 +665,11 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": true,
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     }
   },
   "complete": false,
-  "generatedAt": "2026-12-24T04:30:02.556Z"
+  "generatedAt": "2026-12-24T04:33:25.331Z"
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "CAIXA Loterias",
-  "attemptedAt": "2026-12-27T15:17:48.518Z",
+  "attemptedAt": "2026-12-27T15:27:50.707Z",
   "freshUnits": 0,
   "failedUnits": [
     "2484",
@@ -13,7 +13,7 @@
       "id": "2484",
       "slug": "we",
       "name": "Casa Lotérica WE",
-      "attemptedAt": "2026-12-27T15:17:48.518Z",
+      "attemptedAt": "2026-12-27T15:27:50.707Z",
       "fetchedAt": "2026-12-27T15:10:01.331Z",
       "stale": true,
       "offers": [
@@ -896,5 +896,5 @@
     "lidoEm": "2026-12-27T15:10:03.780Z"
   },
   "complete": false,
-  "generatedAt": "2026-12-27T15:17:49.160Z"
+  "generatedAt": "2026-12-27T15:27:51.090Z"
 }

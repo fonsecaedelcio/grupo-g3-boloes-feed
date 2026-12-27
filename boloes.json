@@ -1,10 +1,10 @@
 {
   "version": 1,
   "source": "CAIXA Loterias",
-  "collector": "pc-n8n",
-  "attemptedAt": "2026-12-27T01:10:01.095Z",
-  "freshUnits": 1,
+  "attemptedAt": "2026-12-27T01:10:55.546Z",
+  "freshUnits": 0,
   "failedUnits": [
+    "2484",
     "20665",
     "13979"
   ],
@@ -13,9 +13,9 @@
       "id": "2484",
       "slug": "we",
       "name": "Casa Lotérica WE",
-      "attemptedAt": "2026-12-27T01:10:01.095Z",
+      "attemptedAt": "2026-12-27T01:10:55.547Z",
       "fetchedAt": "2026-12-27T01:10:01.431Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODI2OTEwMDM7MTA3Nzk7",
@@ -212,7 +212,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": false,
+      "error": "fonte oficial respondeu HTTP 403"
     },
     "13979": {
       "id": "13979",
@@ -575,7 +577,7 @@
         }
       ],
       "skipped": true,
-      "error": "Request failed with status code 429"
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     },
     "20665": {
       "id": "20665",
@@ -665,9 +667,9 @@
         }
       ],
       "skipped": true,
-      "error": "Request failed with status code 429"
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     }
   },
   "complete": false,
-  "generatedAt": "2026-12-27T01:10:01.940Z"
+  "generatedAt": "2026-12-27T01:10:55.941Z"
 }

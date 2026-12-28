@@ -1,10 +1,10 @@
 {
   "version": 1,
   "source": "CAIXA Loterias",
-  "collector": "pc-n8n",
-  "attemptedAt": "2026-12-28T06:50:01.283Z",
-  "freshUnits": 1,
+  "attemptedAt": "2026-12-28T06:54:14.897Z",
+  "freshUnits": 0,
   "failedUnits": [
+    "2484",
     "20665",
     "13979"
   ],
@@ -13,9 +13,9 @@
       "id": "2484",
       "slug": "we",
       "name": "Casa Lotérica WE",
-      "attemptedAt": "2026-12-28T06:50:01.284Z",
+      "attemptedAt": "2026-12-28T06:54:14.897Z",
       "fetchedAt": "2026-12-28T06:50:15.169Z",
-      "stale": false,
+      "stale": true,
       "offers": [
         {
           "id": "MjAyNjsxMTs1ODI2OTEwMDQ7MTA3Nzk7",
@@ -212,7 +212,9 @@
           "cidade": "SAO PAULO",
           "uf": "SP"
         }
-      ]
+      ],
+      "skipped": false,
+      "error": "fonte oficial respondeu HTTP 403"
     },
     "13979": {
       "id": "13979",
@@ -562,7 +564,7 @@
         }
       ],
       "skipped": true,
-      "error": "timeout of 15000ms exceeded"
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     },
     "20665": {
       "id": "20665",
@@ -652,9 +654,9 @@
         }
       ],
       "skipped": true,
-      "error": "timeout of 15000ms exceeded"
+      "error": "consulta não executada após HTTP 403 na mesma origem"
     }
   },
   "complete": false,
-  "generatedAt": "2026-12-28T06:50:45.178Z"
+  "generatedAt": "2026-12-28T06:54:15.366Z"
 }

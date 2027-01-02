@@ -1,7 +1,38 @@
 {
-  "data": "31/12/2026",
-  "titulo": "quinta-feira, 31/12",
-  "gerado": "2027-01-01T20:35:30.106Z",
-  "jogos": [],
-  "lojas": {}
+  "data": "01/01/2027",
+  "titulo": "sexta-feira, 01/01",
+  "gerado": "2027-01-02T15:19:50.094Z",
+  "jogos": [
+    {
+      "jogo": "megasena",
+      "concurso": 3100,
+      "dezenas": [
+        "05",
+        "15",
+        "35",
+        "49",
+        "54",
+        "59"
+      ],
+      "extra": "",
+      "acumulou": false,
+      "proximo": 3500000,
+      "ganhadores": 7,
+      "premio": 129299651
+    }
+  ],
+  "lojas": {
+    "tomazini": {
+      "arquivo": "resultados/tomazini.jpg",
+      "legenda": "🎯 Resultados de sexta-feira, 01/01\n\n• Mega-Sena (concurso 3100): saiu! 7 apostas ganhadoras, R$ 129.299.651,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511978962327\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 013979\n\n📍 Av. Boturussu, 2074 · Centro de Ermelino Matarazzo\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+    },
+    "praca-xi": {
+      "arquivo": "resultados/praca-xi.jpg",
+      "legenda": "🎯 Resultados de sexta-feira, 01/01\n\n• Mega-Sena (concurso 3100): saiu! 7 apostas ganhadoras, R$ 129.299.651,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511960480263\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 020665\n\n📍 Praça Rev. Mattathias Gomes dos Santos, 8 · Praça 11\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+    },
+    "we": {
+      "arquivo": "resultados/we.jpg",
+      "legenda": "🎯 Resultados de sexta-feira, 01/01\n\n• Mega-Sena (concurso 3100): saiu! 7 apostas ganhadoras, R$ 129.299.651,00\n\nFaça seu jogo ou garanta sua cota de bolão:\n👉 WhatsApp: https://wa.me/5511976589981\n👉 Bolões online: grupog3lotericas.com.br\n🛒 Comprando no Marketplace? Use o código da loja: 002484\n\n📍 Estrada do Lageado Velho, 1013 · Guaianazes\nResultados oficiais; prêmios estimados. Apostar é para maiores de 18 anos."
+    }
+  }
 }
